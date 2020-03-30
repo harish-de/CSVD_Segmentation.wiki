@@ -7,7 +7,7 @@
    * GE3T_DIR = ‘P:\\Clean_Datasets_Backup\\WMH\\Amsterdam_GE3T\\GE3T’        # Example path
    * SINGAPORE_DIR = 'P:\\Clean_Datasets_Backup\\WMH\\Singapore\\Singapore'   # Example path
    * UTRECHT_DIR = 'P:\\Clean_Datasets_Backup\\WMH\\Utrecht\\Utrecht'         # Example path
-2. Execute the code - Only the preprocessing.py 
+2. Execute the code - Only the '**preprocessing.py**' 
 
 ### The output of the program returns the below results
 1.  The normalised preprocessed images will be stored in the folders (dir_input, dir_output)
@@ -20,7 +20,7 @@ Note: For each hospital, only 17 out of 20 images were used for training the net
 
 ### The output of the program returns the below results
 1. The model will be trained(200 epochs) and for each epoch, the model will save a '**checkpoint.pth.tar**' file in checkpoints folder
-2. The losses for corresponding epoch will be saved locally in a text file as 'plot_loss.txt'
+2. The losses for corresponding epoch will be saved locally in a text file as '**plot_loss.txt**'
 
 ## Epoch losses graph plot
 1. Convert the '**plot_loss.txt**' file to '**epoch_losses.csv**' manually by removing the square brackets from the text file (Reference files are provided)
@@ -32,7 +32,7 @@ Note: For each hospital, only 17 out of 20 images were used for training the net
 ## Testing the model
 ### Make the below changes in the '**test.py**' file
 1. Update the test_subject = ‘P:\\Clean_Datasets_Backup\\WMH\\Utrecht\\Utrecht\\49'    # Example path
-2. Choose the best 'checkpoint.pth.tar' file and update the path = 'checkpoints\\checkpoint_75.pth.tar' # Example 
+2. Choose the best '**checkpoint.pth.tar**' file and update the path = 'checkpoints\\checkpoint_75.pth.tar' # Example 
 
 ### The output of the program returns the below results
 1. Two files will be saved locally as '***_predicted.nii**' and '***_actual.nii**' (* denotes test subject folder name, in this case it is '**49_predicted.nii**' and '**49_actual.nii**')
