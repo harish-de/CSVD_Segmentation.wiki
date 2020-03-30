@@ -1,4 +1,4 @@
-**White Matter Hyperintensities Segmentation using U-Net**
+# White Matter Hyperintensities Segmentation using U-Net
 # Steps to be followed for execution of the code
 
 ## Preprocessing the input and ground truth images
