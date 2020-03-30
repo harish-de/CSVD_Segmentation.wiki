@@ -35,7 +35,7 @@ Note: For each hospital, only 17 out of 20 images were used for training the net
 2. Choose the best '**checkpoint.pth.tar**' file and update the path = 'checkpoints\\checkpoint_75.pth.tar' # Example 
 
 ### The output of the program returns the below results
-1. Two files will be saved locally as '***_predicted.nii**' and '***_actual.nii**' (* denotes test subject folder name, in this case it is '**49_predicted.nii**' and '**49_actual.nii**')
+1. Two files will be saved locally as '**prefix_predicted.nii**' and '**prefix_actual.nii**' (prefix denotes test subject folder name, in this case it is '**49_predicted.nii**' and '**49_actual.nii**')
 
 
 
