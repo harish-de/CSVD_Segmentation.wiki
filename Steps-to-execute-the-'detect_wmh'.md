@@ -1,4 +1,4 @@
-# Steps to execute 'detect_wmh.rar'
+
 
 ## Directories
 
