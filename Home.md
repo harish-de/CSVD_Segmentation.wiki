@@ -1,5 +1,5 @@
 # White Matter Hyperintensities Segmentation using U-Net
-# Steps to be followed for execution of the code
+# Steps to be followed for execution of the 'unet_wmh.zip'
 
 ## Preprocessing the input and ground truth images
 ### Make the below changes in the '**preprocessing.py**' file
