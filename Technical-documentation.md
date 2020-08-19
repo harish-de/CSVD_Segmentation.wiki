@@ -14,6 +14,8 @@ In this case, two clinical data sets are treated as training data and the other 
 
 
 **def preprocess_ge3t(self, flair_path, t1_path):**
+flair_path = file location of FLAIR image of subject
+t1_path = file location of T!image of subject
 
 * Preprocess the input images of "GE3T" dataset
 * Preprocess both the FLAIR and T1 images of each subject are preprocessed
@@ -48,5 +50,11 @@ In this case, two clinical data sets are treated as training data and the other 
 
 **def getAxialSlices(self, input_img, output_img):**
 
+* Extract 2D slices along "Z" dimension of input and ground truth images
+* Return a list of corresponding (x,y) pair where x & y being a slice of input and ground truth images respectively in tensor format.
 
 **def create_dataset(self, directory, test_clinic_data):**
+
+* This method is invoked from main()
+* Call preprocessing functions for training data set
+* Return the 2D axial slices of training data set and file locations of test images
