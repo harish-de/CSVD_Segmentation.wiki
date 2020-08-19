@@ -10,3 +10,34 @@
 
 > * Prepare dataset with an equal number of positive and negative patches 
 ***
+
+### create_dataloader.py
+> **def trainTestSplit(self, dataset, val_share):**
+
+> dataset = complete data set after preprocessing
+
+> val_share = validation data set size
+
+> * Return training and validation set
+***
+
+> **def create_dset_screening_stage1(self,dset):**
+
+> * Convert the data set into torch format
+***
+
+### dataloader.py
+
+Split the complete data set into train, validation and test sets based on number of CMB patches in each subject
+
+**def get_split(self,input_dir):**
+
+input_dir = file location of home directory
+
+* Read the ground truth of each subject
+* If the ground truth has a CMB, append it to a dictionary (subject, number of CMB in that subject)
+* Now split the dictionary based on a fixed percentage of train, validation and test set ratio
+
+
+
+
