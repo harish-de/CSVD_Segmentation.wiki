@@ -81,9 +81,9 @@ test_clinic_data = name of test data set
 * Return the 2D axial slices of training data set and file locations of test images
 ***
 
-### cross_validation - preparing_dataset.py
+### held_out - preparing_dataset.py
 
-In this case, two clinical data sets are treated as training data and the other one as test data.
+In this case, a specified number of images are treated as training set while remaining are test set.
 ***
 
 
@@ -145,12 +145,13 @@ input_image = file location of the manually annotated ground truth of the subjec
 ***
 
 
-**def create_dataset(self, directory, test_clinic_data):**
+**def create_dataset(self, directory, num_training_images):**
 
 directory = home directory containing all the clinical data set
-test_clinic_data = name of test data set 
+num_training_images = number of images to be trained on
 
 * This method is invoked from main()
+* Select random images from each clinic data set (equal to num_training_images) 
 * Call preprocessing functions for training data set
 * Return the 2D axial slices of training data set and file locations of test images
 ***
