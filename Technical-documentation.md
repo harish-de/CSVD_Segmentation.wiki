@@ -156,3 +156,10 @@ num_training_images = number of images to be trained on
 * Return the 2D axial slices of training data set and file locations of test images
 ***
 
+## evaluation:
+
+performs two operations:
+1. Generate segmentation output based on the trained model (generate y^)
+2. Evaluate metrics such as dice similarity coefficient (DSC), average volume difference (AVD), hausdorff distance, recall and f1 based on the given ground truth and predicted output images
+***
+
