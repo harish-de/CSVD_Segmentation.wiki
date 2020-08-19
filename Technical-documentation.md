@@ -26,8 +26,8 @@ In this case, two clinical data sets are treated as training data and the other 
 
 **def preprocess_seg_ge3t(self, seg_path):**
 
-* Preprocess the ground truth images of GE3T dataset
-* Crop or pad the image to uniform size of 200 x 200
+* Preprocess the ground truth images of "GE3T" dataset
+* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 
 **def utrecht_singapore_preprocessing_t1(self, input_image):**
 
@@ -37,9 +37,14 @@ In this case, two clinical data sets are treated as training data and the other 
 
 **def utrecht_singapore_preprocessing_flair(self, input_image):**
 
+* Preprocess the FLAIR image of "Utrecht" and "Singapore" data set
+* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 
  **def utrecht_singapore_out_preprocessing(self, input_image):**
 
+* Preprocess the ground truth images of "Utrecht" and "Singapore" data set
+* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 
 **def getAxialSlices(self, input_img, output_img):**
 
