@@ -30,14 +30,23 @@
 
 Split the complete data set into train, validation and test sets based on number of CMB patches in each subject
 
-**def get_split(self,input_dir):**
+> **def get_split(self,input_dir):**
 
-input_dir = file location of home directory
+> input_dir = file location of home directory
 
-* Read the ground truth of each subject
-* If the ground truth has a CMB, append it to a dictionary (subject, number of CMB in that subject)
-* Now split the dictionary based on a fixed percentage of train, validation and test set ratio
+> * Read the ground truth of each subject
+> * If the ground truth has a CMB, append it to a dictionary (subject, number of CMB in that subject)
+> * Now split the dictionary based on a fixed percentage of train, validation and test set ratio
 
+### discrimination_dataset.py
 
+> **def prepare_datset_with_mimics(subjects, checkpoint):**
+
+> subjects = list of train subjects
+> checkpoint = trained model from screening stage-2
+
+> * Evaluate the train subjects based on the trained model of screening stage-2
+> * Find out positives and false positives based on this evaluation
+> * This dataset is used for training the discrimination stage
 
 
