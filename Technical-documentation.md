@@ -282,8 +282,38 @@ train and validate the input images on the U-Net model
 
 ***
 
-**def train_stage(self, train_loader, model, epoch, num_epochs):**
+> **def train_stage(self, train_loader, model, epoch, num_epochs):**
 
-**def validation(self, val_loader, epoch_index):**
+> train_loader = torch dataloader of preprocessed training images
 
-**def train_data(self, preprocessed_data): **
+> model = instance of U-Net model
+
+> epoch = current epoch index
+
+> num_epochs = total number of epochs
+
+> * Train the preprocessed input images
+> * Optimizer = Adam; learning rate = 0.0002, loss function = Dice similarity coefficient
+> * Returns the average training loss of each epoch
+***
+
+> **def validation(self, val_loader, epoch_index):**
+
+> val_loader= torch dataloader of preprocessed validation images
+
+> epoch_index = current epoch index
+
+> * Validates the preprocessed images based on checkpoint trained from the current epoch
+> * Returns the average validation loss of each epoch
+***
+
+> **def train_data(self, preprocessed_data): **
+
+> preprocessed data = preprocessed input images from "preparing_dataset.py"
+
+> * Splits the data into training and validation
+> * Call train_stage() with training set and validation() with validation set for a specific number of epochs
+> * Call save_checkpoint() to save the trained model for each epoch
+> * Save the training and validation loss in "plot_loss.txt"
+
+***
