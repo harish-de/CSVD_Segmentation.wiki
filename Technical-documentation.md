@@ -158,8 +158,62 @@ num_training_images = number of images to be trained on
 
 ## evaluation:
 
-performs two operations:
+Performs two operations:
 1. Generate segmentation output based on the trained model (generate y^)
-2. Evaluate metrics such as dice similarity coefficient (DSC), average volume difference (AVD), hausdorff distance, recall and f1 based on the given ground truth and predicted output images
+2. Evaluate metrics such as dice similarity coefficient (DSC), average volume difference (AVD), Hausdorff distance, recall and f1 based on the given ground truth and predicted output images
 ***
 
+### metric_results.py
+
+Evaluate metrics - DSC, AVD, Recall, and F1
+***
+
+**def getImages(testFilename, c):**
+
+testFilename = file location of ground truth image
+
+resultFilename = file location of the predicted output image
+
+* Create a binary mask for ground truth and predicate image
+
+***
+
+**def getDSC(testImage, resultImage):**
+
+testImage = ground truth in SimpleITK format processed from getImages()
+
+resultImage = predicate image in SimpleITK format processed from getImages()
+
+* Calculate the DSC between two images
+
+***
+
+**def getHausdorff(testImage, resultImage):**
+
+testImage = ground truth in SimpleITK format processed from getImages()
+
+resultImage = predicate image in SimpleITK format processed from getImages()
+
+* Calculate the Hausdorff distance between two images
+
+***
+
+**def getLesionDetection(testImage, resultImage):**
+
+testImage = ground truth in SimpleITK format processed from getImages()
+
+resultImage = predicate image in SimpleITK format processed from getImages()
+
+* Calculate the Recall and F1 between two images
+
+***
+
+**def getAVD(testImage, resultImage):**
+
+testImage = ground truth in SimpleITK format processed from getImages()
+
+resultImage = predicate image in SimpleITK format processed from getImages()
+
+* Calculate the AVD between two images
+
+***
