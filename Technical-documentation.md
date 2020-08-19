@@ -26,14 +26,14 @@ t1_path = file location of T1image of subject
 * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
 
-
-
 **def preprocess_seg_ge3t(self, seg_path):**
 
 seg_path = file location of the manually annotated ground truth of the subject
 
 * Preprocess the ground truth images of "GE3T" dataset
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+***
+
 
 **def utrecht_singapore_preprocessing_t1(self, input_image):**
 
@@ -41,7 +41,9 @@ input_image = file location of the T1 image of the subject
 
 * Preprocess the T1 image of "Utrecht" and "Singapore" data set
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
-* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value 
+* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+***
+ 
 
 **def utrecht_singapore_preprocessing_flair(self, input_image):**
 
@@ -50,6 +52,8 @@ input_image = file location of the FLAIR image of the subject
 * Preprocess the FLAIR image of "Utrecht" and "Singapore" data set
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+***
+
 
  **def utrecht_singapore_out_preprocessing(self, input_image):**
 
@@ -57,14 +61,24 @@ input_image = file location of the manually annotated ground truth of the subjec
 
 * Preprocess the ground truth images of "Utrecht" and "Singapore" data set
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+***
+
 
 **def getAxialSlices(self, input_img, output_img):**
 
 * Extract 2D slices along "Z" dimension of input and ground truth images
 * Return a list of corresponding (x,y) pair where x & y being a slice of input and ground truth images respectively in tensor format.
+***
+
 
 **def create_dataset(self, directory, test_clinic_data):**
+
+directory = home directory containing all the clinical data set
+test_clinic_data = name of test data set 
 
 * This method is invoked from main()
 * Call preprocessing functions for training data set
 * Return the 2D axial slices of training data set and file locations of test images
+***
+
+
