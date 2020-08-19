@@ -307,7 +307,7 @@ train and validate the input images on the U-Net model
 > * Returns the average validation loss of each epoch
 ***
 
-> **def train_data(self, preprocessed_data): **
+> **def train_data(self, preprocessed_data):**
 
 > preprocessed data = preprocessed input images from "preparing_dataset.py"
 
