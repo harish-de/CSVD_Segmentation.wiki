@@ -263,3 +263,27 @@ Generate the predicated output based on the trained network
 > * Calculate metric values for predicted output and saves to file "evaluation_heldout.txt"
 
 ***
+
+## executor
+
+train and validate the input images on the U-Net model
+
+### train_data - train.py
+
+> **def save_checkpoint(self, state, count, filename='checkpoints\\checkpoint.pth.tar'):**
+
+> state = model weights
+
+> count = current epoch
+
+> filename = file location to save the checkpoint for each epoch
+
+> * saves the training checkpoint for each epoch
+
+***
+
+**def train_stage(self, train_loader, model, epoch, num_epochs):**
+
+**def validation(self, val_loader, epoch_index):**
+
+**def train_data(self, preprocessed_data): **
