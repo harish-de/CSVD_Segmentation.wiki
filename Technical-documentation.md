@@ -364,7 +364,7 @@ train and validate the input images on the U-Net model
 
 > num_images = number of images in the training set
 
-> * data set is preprocessed, training and evaluated
+> * data set is preprocessed, trained and evaluated
 ***
 
 > **def cross_validation(file_location, test_clinic_data):**
@@ -373,6 +373,6 @@ train and validate the input images on the U-Net model
 
 > test_clinic_data = clinic data as test set
 
-> * data set is preprocessed, training and evaluated
+> * data set is preprocessed, trained and evaluated
 ***
 
