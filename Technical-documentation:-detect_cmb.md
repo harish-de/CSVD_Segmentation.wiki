@@ -37,6 +37,7 @@ Split the complete data set into train, validation and test sets based on number
 > * Read the ground truth of each subject
 > * If the ground truth has a CMB, append it to a dictionary (subject, number of CMB in that subject)
 > * Now split the dictionary based on a fixed percentage of train, validation and test set ratio
+***
 
 ### discrimination_dataset.py
 
@@ -48,5 +49,28 @@ Split the complete data set into train, validation and test sets based on number
 > * Evaluate the train subjects based on the trained model of screening stage-2
 > * Find out positives and false positives based on this evaluation
 > * This dataset is used for training the discrimination stage
+***
+
+### generate_patches.py
+
+> **def cut_3d_image(self, index_x, index_y, index_z, size_x, size_y, size_z, x_stride, y_stride, z_stride, img, image,gt):**
+
+> * Cut the 3D volumetric data into 3D patches of 16 x 16 x 10 size
+> * Return the patches - these patches are used for training
+***
+
+> **def create_3dpatches(self,subjects):**
+
+> subjects = preprocessed x,y pair where x = input and y = ground truth
+
+> * Define the size of the 3D patch here
+> * Invoke cut_3d_image() to create 3D patches
+***
+
+## executor
+
+### screening_stage.py
+* train and validate the screening stage-1 and checkpoints for each epoch is saved
+
 
 
