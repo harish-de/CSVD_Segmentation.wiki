@@ -317,3 +317,23 @@ train and validate the input images on the U-Net model
 > * Save the training and validation loss in "plot_loss.txt"
 
 ***
+
+### loss.py
+
+> **def dice_coef_for_training(self, y_pred, y_true):**
+
+> y_pred = predicted output
+
+> y_true = actual ground truth
+
+> * Return the Dice similarity score
+
+***
+> **dice_coef_loss(self, y_pred, y_true):**
+
+> y_pred = predicted output
+
+> y_true = actual ground truth
+
+> * Return the Dice loss
+***
