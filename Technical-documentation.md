@@ -224,12 +224,14 @@ Generate the predicated output based on the trained network
 
 ***
 
-** def test_evaluation(self, test_subjects, checkpoint):
+**def test_evaluation(self, test_subjects, checkpoint):**
 
 test_subjects = list of file locations of test subjects
 
-checkpoint = file location of trained weights to generate the segmentation output for given test image
+checkpoint = file location of trained weights to generate the segmentation output for a given test image
 
 * Preprocess the test subject as done in dataloader
-* Loads the model from "checkpoint" and predicts an output for test subject
+* Loads the model from "checkpoint" and predicts an output for the test subject
 * Calculate metric values for predicted output and saves to file "evaluation_heldout.txt"
+
+***
