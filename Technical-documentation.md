@@ -14,8 +14,10 @@ In this case, two clinical data sets are treated as training data and the other 
 
 
 **def preprocess_ge3t(self, flair_path, t1_path):**
-flair_path = file location of FLAIR image of subject
-t1_path = file location of T!image of subject
+
+flair_path = file location of FLAIR image of the subject 
+
+t1_path = file location of T1image of subject
 
 * Preprocess the input images of "GE3T" dataset
 * Preprocess both the FLAIR and T1 images of each subject are preprocessed
@@ -28,10 +30,14 @@ t1_path = file location of T!image of subject
 
 **def preprocess_seg_ge3t(self, seg_path):**
 
+seg_path = file location of the manually annotated ground truth of the subject
+
 * Preprocess the ground truth images of "GE3T" dataset
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 
 **def utrecht_singapore_preprocessing_t1(self, input_image):**
+
+input_image = file location of the T1 image of the subject
 
 * Preprocess the T1 image of "Utrecht" and "Singapore" data set
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
@@ -39,11 +45,15 @@ t1_path = file location of T!image of subject
 
 **def utrecht_singapore_preprocessing_flair(self, input_image):**
 
+input_image = file location of the FLAIR image of the subject
+
 * Preprocess the FLAIR image of "Utrecht" and "Singapore" data set
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 
  **def utrecht_singapore_out_preprocessing(self, input_image):**
+
+input_image = file location of the manually annotated ground truth of the subject
 
 * Preprocess the ground truth images of "Utrecht" and "Singapore" data set
 * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
