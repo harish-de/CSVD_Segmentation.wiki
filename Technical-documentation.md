@@ -25,59 +25,59 @@ In this case, two clinical data sets are treated as training data and the other 
 > * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
 
-**def preprocess_seg_ge3t(self, seg_path):**
+> **def preprocess_seg_ge3t(self, seg_path):**
 
-seg_path = file location of the manually annotated ground truth of the subject
+> seg_path = file location of the manually annotated ground truth of the subject
 
-* Preprocess the ground truth images of "GE3T" dataset
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Preprocess the ground truth images of "GE3T" dataset
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 ***
 
 
-**def utrecht_singapore_preprocessing_t1(self, input_image):**
+> **def utrecht_singapore_preprocessing_t1(self, input_image):**
 
-input_image = file location of the T1 image of the subject
+> input_image = file location of the T1 image of the subject
 
-* Preprocess the T1 image of "Utrecht" and "Singapore" data set
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
-* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+> * Preprocess the T1 image of "Utrecht" and "Singapore" data set
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
  
 
-**def utrecht_singapore_preprocessing_flair(self, input_image):**
+> **def utrecht_singapore_preprocessing_flair(self, input_image):**
 
-input_image = file location of the FLAIR image of the subject
+> input_image = file location of the FLAIR image of the subject
 
-* Preprocess the FLAIR image of "Utrecht" and "Singapore" data set
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
-* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+> * Preprocess the FLAIR image of "Utrecht" and "Singapore" data set
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
 
 
- **def utrecht_singapore_out_preprocessing(self, input_image):**
+>  **def utrecht_singapore_out_preprocessing(self, input_image):**
 
-input_image = file location of the manually annotated ground truth of the subject
+> input_image = file location of the manually annotated ground truth of the subject
 
-* Preprocess the ground truth images of "Utrecht" and "Singapore" data set
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Preprocess the ground truth images of "Utrecht" and "Singapore" data set
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 ***
 
 
-**def getAxialSlices(self, input_img, output_img):**
+> **def getAxialSlices(self, input_img, output_img):**
 
-* Extract 2D slices along "Z" dimension of input and ground truth images
-* Return a list of corresponding (x,y) pair where x & y being a slice of input and ground truth images respectively in tensor format.
+> * Extract 2D slices along "Z" dimension of input and ground truth images
+> * Return a list of corresponding (x,y) pair where x & y being a slice of input and ground truth images respectively in tensor format.
 ***
 
 
-**def create_dataset(self, directory, test_clinic_data):**
+> **def create_dataset(self, directory, test_clinic_data):**
 
-directory = home directory containing all the clinical data set
-test_clinic_data = name of test data set 
+> directory = home directory containing all the clinical data set
+> test_clinic_data = name of test data set 
 
-* This method is invoked from main()
-* Call preprocessing functions for training data set
-* Return the 2D axial slices of training data set and file locations of test images
+> * This method is invoked from main()
+> * Call preprocessing functions for training data set
+> * Return the 2D axial slices of training data set and file locations of test images
 ***
 
 ### held_out - preparing_dataset.py
@@ -86,97 +86,103 @@ In this case, a specified number of images are treated as training set while rem
 ***
 
 
-**def preprocess_ge3t(self, flair_path, t1_path):**
+> **def preprocess_ge3t(self, flair_path, t1_path):**
 
-flair_path = file location of FLAIR image of the subject 
+> flair_path = file location of FLAIR image of the subject 
 
-t1_path = file location of T1image of subject
+> t1_path = file location of T1image of subject
 
-* Preprocess the input images of "GE3T" dataset
-* Preprocess both the FLAIR and T1 images of each subject are preprocessed
-* Create a single 3D volumetric data of each subject with 2 channels (FLAIR + T1)
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
-* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+> * Preprocess the input images of "GE3T" dataset
+> * Preprocess both the FLAIR and T1 images of each subject are preprocessed
+> * Create a single 3D volumetric data of each subject with 2 channels (FLAIR + T1)
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
 
-**def preprocess_seg_ge3t(self, seg_path):**
+> **def preprocess_seg_ge3t(self, seg_path):**
 
-seg_path = file location of the manually annotated ground truth of the subject
+> seg_path = file location of the manually annotated ground truth of the subject
 
-* Preprocess the ground truth images of "GE3T" dataset
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Preprocess the ground truth images of "GE3T" dataset
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 ***
 
 
-**def utrecht_singapore_preprocessing_t1(self, input_image):**
+> **def utrecht_singapore_preprocessing_t1(self, input_image):**
 
-input_image = file location of the T1 image of the subject
+> input_image = file location of the T1 image of the subject
 
-* Preprocess the T1 image of "Utrecht" and "Singapore" data set
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
-* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+> * Preprocess the T1 image of "Utrecht" and "Singapore" data set
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
  
 
-**def utrecht_singapore_preprocessing_flair(self, input_image):**
+> **def utrecht_singapore_preprocessing_flair(self, input_image):**
 
-input_image = file location of the FLAIR image of the subject
+> input_image = file location of the FLAIR image of the subject
 
-* Preprocess the FLAIR image of "Utrecht" and "Singapore" data set
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
-* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+> * Preprocess the FLAIR image of "Utrecht" and "Singapore" data set
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
 
 
- **def utrecht_singapore_out_preprocessing(self, input_image):**
+>  **def utrecht_singapore_out_preprocessing(self, input_image):**
 
-input_image = file location of the manually annotated ground truth of the subject
+> input_image = file location of the manually annotated ground truth of the subject
 
-* Preprocess the ground truth images of "Utrecht" and "Singapore" data set
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Preprocess the ground truth images of "Utrecht" and "Singapore" data set
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
 ***
 
 
-**def getAxialSlices(self, input_img, output_img):**
+> **def getAxialSlices(self, input_img, output_img):**
 
-* Extract 2D slices along "Z" dimension of input and ground truth images
-* Return a list of corresponding (x,y) pair where x & y being a slice of input and ground truth images respectively in tensor format.
+> * Extract 2D slices along "Z" dimension of input and ground truth images
+> * Return a list of corresponding (x,y) pair where x & y being a slice of input and ground truth images respectively in tensor format.
 ***
 
 
-**def create_dataset(self, directory, num_training_images):**
+> **def create_dataset(self, directory, num_training_images):**
 
-directory = home directory containing all the clinical data set
-num_training_images = number of images to be trained on
+> directory = home directory containing all the clinical data set
+> num_training_images = number of images to be trained on
 
-* This method is invoked from main()
-* Select random images from each clinic data set (equal to num_training_images) 
-* Call preprocessing functions for training data set
-* Return the 2D axial slices of training data set and file locations of test images
+> * This method is invoked from main()
+> * Select random images from each clinic data set (equal to num_training_images) 
+> * Call preprocessing functions for training data set
+> * Return the 2D axial slices of training data set and file locations of test images
 ***
 
 ### dataloader.py
 
-**def trainTestSplit(self, dataset,val_share):**
+> **def trainTestSplit(self, dataset,val_share):**
 
-dataset = preprocessed data set
+> dataset = preprocessed data set
 
-val_share = validation ratio
+> val_share = validation ratio
 
-* Compute the length of the preprocessed data set
-* Split the datasets into train and validation sets based on validation ratio
+> * Compute the length of the preprocessed data set
+> * Split the datasets into train and validation sets based on validation ratio
 
-**def create_train_val_dset(self, preprocessed_data):**
+***
 
-preprocessed_data = preprocessed data set from "preparing_dataset.py"
+> **def create_train_val_dset(self, preprocessed_data):**
 
-* Return dataloader for training and validation data returned from "trainTestSplit()" in torch data type
-* The batch size and validation data set size is set in this method
+> preprocessed_data = preprocessed data set from "preparing_dataset.py"
 
-**def create_test_dset(self, test_data):**
+> * Return dataloader for training and validation data returned from "trainTestSplit()" in torch data type
+> * The batch size and validation data set size is set in this method
 
-* Return dataloader for test data in torch data type
-* The batch size for test set is set in this method
+***
+
+> **def create_test_dset(self, test_data):**
+
+> * Return dataloader for test data in torch data type
+> * The batch size for test set is set in this method
+
+***
 
 ## evaluation:
 
@@ -190,53 +196,53 @@ Performs two operations:
 Evaluate metrics - DSC, AVD, Recall, and F1
 ***
 
-**def getImages(testFilename, c):**
+> **def getImages(testFilename, c):**
 
-testFilename = file location of ground truth image
+> testFilename = file location of ground truth image
 
-resultFilename = file location of the predicted output image
+> resultFilename = file location of the predicted output image
 
-* Create a binary mask for ground truth and predicate image
-
-***
-
-**def getDSC(testImage, resultImage):**
-
-testImage = ground truth in SimpleITK format processed from getImages()
-
-resultImage = predicate image in SimpleITK format processed from getImages()
-
-* Calculate the DSC between two images
+> * Create a binary mask for ground truth and predicate image
 
 ***
 
-**def getHausdorff(testImage, resultImage):**
+> **def getDSC(testImage, resultImage):**
 
-testImage = ground truth in SimpleITK format processed from getImages()
+> testImage = ground truth in SimpleITK format processed from getImages()
 
-resultImage = predicate image in SimpleITK format processed from getImages()
+> resultImage = predicate image in SimpleITK format processed from getImages()
 
-* Calculate the Hausdorff distance between two images
-
-***
-
-**def getLesionDetection(testImage, resultImage):**
-
-testImage = ground truth in SimpleITK format processed from getImages()
-
-resultImage = predicate image in SimpleITK format processed from getImages()
-
-* Calculate the Recall and F1 between two images
+> * Calculate the DSC between two images
 
 ***
 
-**def getAVD(testImage, resultImage):**
+> **def getHausdorff(testImage, resultImage):**
 
-testImage = ground truth in SimpleITK format processed from getImages()
+> testImage = ground truth in SimpleITK format processed from getImages()
 
-resultImage = predicate image in SimpleITK format processed from getImages()
+> resultImage = predicate image in SimpleITK format processed from getImages()
 
-* Calculate the AVD between two images
+> * Calculate the Hausdorff distance between two images
+
+***
+
+> **def getLesionDetection(testImage, resultImage):**
+
+> testImage = ground truth in SimpleITK format processed from getImages()
+
+> resultImage = predicate image in SimpleITK format processed from getImages()
+
+> * Calculate the Recall and F1 between two images
+
+***
+
+> **def getAVD(testImage, resultImage):**
+
+> testImage = ground truth in SimpleITK format processed from getImages()
+
+> resultImage = predicate image in SimpleITK format processed from getImages()
+
+> * Calculate the AVD between two images
 
 ***
 
@@ -246,14 +252,14 @@ Generate the predicated output based on the trained network
 
 ***
 
-**def test_evaluation(self, test_subjects, checkpoint):**
+> **def test_evaluation(self, test_subjects, checkpoint):**
 
-test_subjects = list of file locations of test subjects
+> test_subjects = list of file locations of test subjects
 
-checkpoint = file location of trained weights to generate the segmentation output for a given test image
+> checkpoint = file location of trained weights to generate the segmentation output for a given test image
 
-* Preprocess the test subject as done in dataloader
-* Loads the model from "checkpoint" and predicts an output for the test subject
-* Calculate metric values for predicted output and saves to file "evaluation_heldout.txt"
+> * Preprocess the test subject as done in dataloader
+> * Loads the model from "checkpoint" and predicts an output for the test subject
+> * Calculate metric values for predicted output and saves to file "evaluation_heldout.txt"
 
 ***
