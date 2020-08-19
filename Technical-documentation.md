@@ -155,6 +155,29 @@ num_training_images = number of images to be trained on
 * Return the 2D axial slices of training data set and file locations of test images
 ***
 
+### dataloader.py
+
+**def trainTestSplit(self, dataset,val_share):**
+
+dataset = preprocessed data set
+
+val_share = validation ratio
+
+* Compute the length of the preprocessed data set
+* Split the datasets into train and validation sets based on validation ratio
+
+**def create_train_val_dset(self, preprocessed_data):**
+
+preprocessed_data = preprocessed data set from "preparing_dataset.py"
+
+* Return dataloader for training and validation data returned from "trainTestSplit()" in torch data type
+* The batch size and validation data set size is set in this method
+
+**def create_test_dset(self, test_data):**
+
+* Return dataloader for test data in torch data type
+* The batch size for test set is set in this method
+
 ## evaluation:
 
 Performs two operations:
