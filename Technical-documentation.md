@@ -12,17 +12,17 @@ performs two operations:
 In this case, two clinical data sets are treated as training data and the other one as test data.
 
 
-**def preprocess_ge3t(self, flair_path, t1_path):**
+> **def preprocess_ge3t(self, flair_path, t1_path):**
 
-flair_path = file location of FLAIR image of the subject 
+> flair_path = file location of FLAIR image of the subject 
 
-t1_path = file location of T1image of subject
+> t1_path = file location of T1image of subject
 
-* Preprocess the input images of "GE3T" dataset
-* Preprocess both the FLAIR and T1 images of each subject are preprocessed
-* Create a single 3D volumetric data of each subject with 2 channels (FLAIR + T1)
-* Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
-* Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
+> * Preprocess the input images of "GE3T" dataset
+> * Preprocess both the FLAIR and T1 images of each subject are preprocessed
+> * Create a single 3D volumetric data of each subject with 2 channels (FLAIR + T1)
+> * Crop or pad the image to uniform size of 200 x 200 along "X" and "Y" dimensions
+> * Normalize the image based on the following steps: gaussian normalization and morphological filling operations based on a specific threshold value
 ***
 
 **def preprocess_seg_ge3t(self, seg_path):**
