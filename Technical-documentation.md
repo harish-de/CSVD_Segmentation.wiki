@@ -352,3 +352,27 @@ train and validate the input images on the U-Net model
 
 > * Plot graph of training and validation loss
 
+## main.py
+
+* Prompts the user to execute a test case, "1" for "Held-out" & "2" for "Cross-validation" 
+* Based on the scenario selected, data set is preprocessed, training and evaluated
+* Checkpoint of training are saved in directory "checkpoints" and evaluation metrics are saved in "evaluation_heldout.txt"
+
+> **def held_out_dataset(file_location,num_images):**
+
+> file_location = home directory 
+
+> num_images = number of images in the training set
+
+> * data set is preprocessed, training and evaluated
+***
+
+> **def cross_validation(file_location, test_clinic_data):**
+
+> file_location = home directory 
+
+> test_clinic_data = clinic data as test set
+
+> * data set is preprocessed, training and evaluated
+***
+
