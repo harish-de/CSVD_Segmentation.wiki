@@ -337,3 +337,18 @@ train and validate the input images on the U-Net model
 
 > * Return the Dice loss
 ***
+
+## model
+### unet_model.py
+
+* defines the U-Net model as per the following figure
+
+## utils
+### plot_losses.py
+
+> **def plot(self, csvFilename):**
+
+> csvFilename = location of plot_loss.txt file containing the training and validation loss
+
+> * Plot graph of training and validation loss
+
