@@ -10,7 +10,6 @@ performs two operations:
 ### cross_validation - preparing_dataset.py
 
 In this case, two clinical data sets are treated as training data and the other one as test data.
-***
 
 
 **def preprocess_ge3t(self, flair_path, t1_path):**
