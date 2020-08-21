@@ -72,5 +72,30 @@ Split the complete data set into train, validation and test sets based on number
 ### screening_stage.py
 * train and validate the screening stage-1 and checkpoints for each epoch is saved
 
+### screening_stage_2.py
+* train and validate the screening stage-2 and checkpoints for each epoch is saved
 
+## model
 
+### screening.py
+* defines network for screening stage
+
+### discrimination.py
+* defines network for discrimination stage
+
+## ops
+
+### dicom_to_nifti.py
+* Convert the DICOM to NIfTI images
+
+### extract_mimics.py
+* Find false positives based on a model trained from screening stage-1
+
+### generateGroundTruth.py
+* Create ground truth based on CMB co-ordinates in meta-file
+
+### normalize_images.py
+* Normalize the intensity of input NIfTI images
+
+### score_map.py
+* To find CMB candidate based on a model trained from screening stage-2
