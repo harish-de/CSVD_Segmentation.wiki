@@ -2,6 +2,24 @@
 
 ## dataloader
 
+###savepatches.py
+
+> **saves ground truth and corresponding input patches in a separate directory**
+
+***
+
+###hdf5_convert.py
+
+> **converts the input and  ground truth patches to a single hdf5 file containing subgroups of 'input_images,'output_images'**
+
+***
+
+###main_hdf5.py
+
+> **main method for accessing hdf5 file and executing screening stage 1 and 2**
+
+***
+
 ### balanced_dataset.py
 
 > **def balanced_dataset(subjects):**
